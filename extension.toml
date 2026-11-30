@@ -4,7 +4,7 @@
 [extension]
 id = "shipwright"
 name = "Shipwright"
-version = "0.2.0"
+version = "0.2.1"
 node = ">=0.6,<1"
 publisher = "pointman-ai"
 summary = "Sets Pointman up with you, and keeps your machines, extensions, agents and projects in order."
